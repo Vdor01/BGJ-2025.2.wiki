@@ -18,3 +18,9 @@ A típusinvariáns megőrzéssel és a privát adattagokkal általában együtt 
 ## GetComponent kerülése
 Micsoda gyönyörű nap... egészen, amíg meg nem látod az ablakban a [`GetComponent<T>()`](https://docs.unity3d.com/6000.0/Documentation/ScriptReference/GameObject.GetComponent.html) függvényt. Jó, ez talán túlzás, igenis lehetnek olyan esetek, ahol ezt érdemes használni, de mivel performance szempontjából elég húsosnak számít, ezért jobb kerülni. Gyakran lehet találkozni vele tutorialokban és példakódokban, de sok helyen a fentebb említett [SerializeField]-es megoldással még az Inspectorban hozzá lehet rendelni egy scripthez a megfelelő referenciákat és így nem kódszinten kell őket begyűjteni.
 *Ami viszont nemhogy nem ajánlott, hanem lényegében tilos, az az `Update()`, vagy hasonló, gyakran futó metódusban való használata, az említett költsége miatt*.
+
+## [AddComponentMenu] attribútum használata
+Az [[AddComponentMenu](https://docs.unity3d.com/ScriptReference/AddComponentMenu.html)] attribútummal az Inspector komponens hozzáadó gombjának menüjét lehet bővíteni. Igaz, a játék funkcionalitásához nem tesz túl sokat hozzá, de legalább valamennyire fancy.
+
+## Namespace-ek és mappák használata
+A kód főbb különböző részeit érdemes namespace-ekbe szervezni, a mappastruktúrát pedig úgy kialakítani, hogy a namespace-ek szintjeinek megfeleljenek. Igaz, hogy ez nem kötelező, (nem Java-ban vagyunk) de így valamivel talán átláthatóbb. Egy teljes namespace-re érvényes dolgok meg mehetnek pl. egy *Utilities* nevű mappába.
