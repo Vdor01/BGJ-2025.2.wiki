@@ -8,6 +8,6 @@ Ahhoz, hogy működjön a script, először az itch.io [butler](https://itch.io/
 Ez lényegében egy .exe fájl, amit Windows-on a környezeti változókon hozzá kell adni a PATH-hoz. Akinek fent van az [itch.io app](https://itch.io/app), az annak a directory-jából is hozzáadhatja külön letöltés nélkül, bár ezt az app frissítheti, ami miatt változhat az elérési út és akkor törik a path.
 
 ## Használat
-A script a butler jelenléte mellett még azt is feltételezi, hogy a projekt könyvtárral egy szinten van egy *Builds* nevű mappa, benne a WebGL.zip fájllal.
+Több script is van, platformonként egy, meg egy, ami az összeset feltölti. Mindegyik script a butler jelenléte mellett még azt is feltételezi, hogy a projekt könyvtárral egy szinten van egy *Builds* nevű mappa, benne a WebGL.zip fájllal.
 
-Az első használatkor be kell majd jelentkezni: [Hivatalos bejelentkezési útmutat](https://itch.io/docs/butler/login.html), utána viszont már elég csak futtatni a scriptet és a többi megy magától.
+Az első használatkor be kell majd jelentkezni: [Hivatalos bejelentkezési útmutat](https://itch.io/docs/butler/login.html), utána viszont már elég csak futtatni a kiválasztott scriptet és a többi megy magától.
