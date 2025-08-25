@@ -9,7 +9,9 @@ Verziókezelésnél a commit/push/pull műveleteken kívül hasznos lehet még a
 - squash: kettő, vagy több commit összevonása
 - reorder: commitok sorrendjének módosítása
 - cherry pick: commit áthozása másik branch-ről
-- rebase: egy másik branch commitjainak behozása az aktuális branch commitjai elé
+- rebase: két branch commitjait lehet vele összefésülni
 - force push: már push-olt változtatások erőszakos felülírása - ez lényegében a föntiek bármelyikével kiváltható
+
+Force push nyugodtan használható olyan branch-en, amin csak egy ember dolgozik, *main*-en viszont inkább kerülendő, mert problémát okozhat másoknak.
 
 A talpraesettebb verziókezelő kliensek általában biztosítanak lehetőséget ezekre.
