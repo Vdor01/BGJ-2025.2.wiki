@@ -8,3 +8,5 @@ Főbb oldalak:
 - [Kommentelés](https://github.com/Vdor01/BGJ-2025.2/wiki/Kommentel%C3%A9s): javaslat kód kommentelésre
 - [Tippek](https://github.com/Vdor01/BGJ-2025.2/wiki/Tippek): tippek és... TRÜKKÖK?!?!
 - [Verziókezelés](https://github.com/Vdor01/BGJ-2025.2/wiki/Verzi%C3%B3kezel%C3%A9s): tanácsok verziókezeléshez
+
+- [Backend info (WIP)](https://github.com/Vdor01/BGJ-2025.2/wiki/Backend)
