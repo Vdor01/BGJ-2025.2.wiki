@@ -17,6 +17,7 @@ Returns the leaderboard as JSON:
 ## `GET https://bgj20252.eu.pythonanywhere.com/submit?name=<name>&score=<score>`
 
 Submits a new entry into the database.
+
 Example:
 `https://bgj20252.eu.pythonanywhere.com/submit?name=Jane%20Doe&score=31`
 
